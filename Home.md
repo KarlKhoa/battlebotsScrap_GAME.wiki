@@ -1,8 +1,8 @@
 Welcome to the battlebotsScrap_GAME wiki!
 
 **Section links**
-* Setting and story
-* Style guide
-* Game design
-* Gameplay and mechanics
+* Setting and story:
+* Style guide:
+* Game design: https://github.com/KarlKhoa/battlebotsScrap_GAME/wiki/Game-Design
+* Gameplay and mechanics:
 
