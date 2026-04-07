@@ -8,6 +8,11 @@ Game Flow
 
 Arena
 
+**Robot Behaviour**
+
+Manager -> Managing -> Switching
+
+
 **Weapon Design breakdown**
 * Passive
 * Active
