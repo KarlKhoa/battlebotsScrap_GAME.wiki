@@ -1,5 +1,7 @@
 Low Poly 3D
-* (Examples)
+* Flat top for Attachments
+* Circular
+* Base Roomba model 12 sided
 
 Bright colours
 * (Examples)
