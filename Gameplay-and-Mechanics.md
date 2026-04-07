@@ -1,7 +1,14 @@
-Movement
+**Main Gameplay**
 
-Health and Damage
+**Movement / Controls**
+Tank controls inspired by tank trouble. purposefully clunky
+Joystick (forward, backwards, turn left, turn right) 
+Controller buttons each activate the attachment on the corresponding side.
 
-Combat
+**Health and Damage**
+Each players attachments can be destroyed
 
-Strech Goals
+**Attachment**
+
+**Alterable stats**
+
