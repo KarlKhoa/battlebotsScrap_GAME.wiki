@@ -8,3 +8,5 @@ Bright colours
 
 Scrappy, ramshackle design. Bots constructed by inexperienced individuals
 * (Examples)
+
+Clarity and visibility in the designs are important to keep the game fast paced.
