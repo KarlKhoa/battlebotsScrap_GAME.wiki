@@ -10,7 +10,10 @@ Controller buttons each activate the attachment on the corresponding side.
 **Health and Damage**
 Each players attachments can be destroyed
 
-**Attachment**
+**Attachments/weapons**
+Each player will receive attachments that they can attach to one of the sides of their robot. Each attachment will be either
+
 
 **Alterable stats**
-
+The stats that can be altered are 
+* 
