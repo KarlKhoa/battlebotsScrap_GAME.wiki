@@ -4,7 +4,7 @@
 Tank controls inspired by tank trouble. purposefully clunky
 Joystick (forward, backwards, turn left, turn right) 
 Controller buttons each activate the attachment on the corresponding side.
-<img width="620" height="674" alt="image" src="https://github.com/user-attachments/assets/49464a29-29f4-4b70-954b-74fee7fb69d7" />
+<img width="539" height="660" alt="image" src="https://github.com/user-attachments/assets/6f7b57b3-61e2-42bd-bddf-34fcb23816e6" />
 
 
 **Health and Damage**
