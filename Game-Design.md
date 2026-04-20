@@ -10,9 +10,17 @@ Target Audience
 
 **Game Flow**
 
-Round based: Selection phase - combat phase - repeat until victory
+Round based: Initial Selection phase - Combat phase - Repeat until victory
+
+**Selection phase**
+Players take turns selecting weapons to attach to their robots from the same pool of (players+1) attachments. Players pick in reverse point order with the leading players picking last.
+During the initial pick phase the order is random and 
+
+
+
 
 Arena: Arenas will be mostly open with some containing hazards, Arena will change for every new combat phase 
+
 
 **Robot Behaviour**
 
