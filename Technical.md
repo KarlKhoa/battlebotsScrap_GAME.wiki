@@ -20,4 +20,4 @@ Collisions with objects such as projectiles and other players' weapons use OnTri
 
 ### Gun and Bullet
 
-Bullets are instantiated by the immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds.
+Bullets are instantiated by the Gun script and immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds.
