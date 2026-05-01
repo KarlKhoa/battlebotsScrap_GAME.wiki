@@ -15,9 +15,6 @@ Health, speed, weight, and traction are stored as empty variables in BlankBot an
 ## Collisions and Damage
 Collisions with objects such as projectiles and other players' weapons use OnTriggerEnter() to apply consequences on a hit. All classes derived from Weapon have a baseDamage float, which determines how much should be subtracted from the player's health on collision with that weapon. Once the player's health reaches zero or less than zero, the bot prefab will destroy itself. 
 
-## Projectiles
-Bullets immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds.
-
 ## Attachments/Weapons
 
 ### Projectiles
