@@ -1,5 +1,3 @@
-#Technical
-
 ## Controls and Input
 Player input is handled by the new unity input system. Control schemes are created in the unity UI using an Input Action Asset as well as auto-generated scripts such as PlayerInputManager. The new input system automatically detects button presses and assigns certain methods to them, which are called from other scripts to "do stuff". 
 For example, OnMove(), which we call in PlayerController, is a Value (Vector2) action in the Player action map with multiple composite bindings for different control schemes. We can give it context for what each composite part (read as a certain Vector2 value) does -In this case, accelerate in a particular direction (see below)- without needing to specify an exact key or button in PlayerController. 
