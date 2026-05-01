@@ -1,3 +1,18 @@
-Movement
-Acceleration is handled by Rigidbody.AddForce which allows for semi realistic movement, bots do not instantaneously move at max speed nor stop after moving at max speed, and can gain momentum
-Turning has the same consideration using Rigidbody.AddTorque to turn the bot, giving it the same semi realistic movement properties as the acceleration
+#Technical
+
+## Controls and Input
+Player input is handled by the new unity input system. Control schemes are created in the unity UI using an Input Action Asset as well as auto-generated scripts such as PlayerInputManager. The new input system automatically detects button presses and assigns certain methods to them, which are called from other scripts to "do stuff". 
+For example, OnMove(), which we call in PlayerController, is a Value (Vector2) action in the Player action map with multiple composite bindings for different control schemes. We can give it context for what each composite part (read as a certain Vector2 value) does -In this case, accelerate in a particular direction (see below)- without needing to specify an exact key or button in PlayerController. 
+
+## Movement
+Acceleration is handled by Rigidbody.AddForce which allows for semi-realistic movement using Unity's physics system. Bots do not instantaneously move at max speed nor stop after moving at max speed, and can gain momentum.
+Turning has the same consideration, using Rigidbody.AddTorque to turn the bot, giving it the same movement properties as the acceleration.
+
+## Multiplayer
+The new input system also handles local multiplayer; we can use OnPlayerJoined() to detect when input from a new controller happens, and spawn in a new GameObject with the PlayerInput component when that happens. In this case, we use an empty Client object with the PlayerInput component, as well as a BotSpawner script that instantiates a child Bot/player Prefab containing the mesh, rigidbody and controller scripts. The reason we keep the Client and Bot Prefab separate is so that we can delete the latter during gameplay without deleting the former, which allows players to destroy each others' bots each round without deleting PlayerInput. This way we can keep track of each players' control scheme, score, and attachments over multiple rounds of gameplay.
+
+## Collisions, Damage, and Projectiles
+
+
+## Attachments
+
