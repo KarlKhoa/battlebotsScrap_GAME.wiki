@@ -19,3 +19,6 @@ Collisions with objects such as projectiles and other players' weapons use OnTri
 Bullets immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds.
 
 ## Attachments/Weapons
+
+### Projectiles
+Bullets immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds.
