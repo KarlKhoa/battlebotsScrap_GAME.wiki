@@ -16,7 +16,7 @@ Health, speed, weight, and traction are stored as empty variables in BlankBot an
 Collisions with objects such as projectiles and other players' weapons use OnTriggerEnter() to apply consequences on a hit. All classes derived from Weapon have a baseDamage float, which determines how much should be subtracted from the player's health on collision with that weapon. Once the player's health reaches zero or less than zero, the bot prefab will destroy itself. 
 
 ## Attachments/Weapons
-
+Every attachment and projectile has its own class deriving from Weapon. This is the case even if the attachment is passive, as "Weapon" is just the internal name for anything that needs to inherit variables or methods from that class. We set up the system in this way so that each class of Weapon can have its own unique behaviour modified from its base class. Any future variants of the existing weapons will inherit from the same tree.
 
 ### Gun and Bullet
 
