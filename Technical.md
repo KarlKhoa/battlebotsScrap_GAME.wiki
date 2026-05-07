@@ -22,4 +22,6 @@ Every attachment and projectile has its own class deriving from Weapon. This is 
 
 Bullets are instantiated in the Gun script and immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds.
 
-## Debugging
+## Formatting
+
+
