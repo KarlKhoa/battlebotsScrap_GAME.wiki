@@ -1,3 +1,7 @@
+## Formatting
+Scripts, functions and GameObjects in the hierarchy are named in PascalCase to match classes. Scenes and variables are named in camelCase. 
+Debug messages should clearly communicate what is happening. Any iterations of a file should be named fileName.00X, counting upwards to 999.
+
 ## Controls and Input
 Player input is handled by the new unity input system. Control schemes are created in the unity UI using an Input Action Asset as well as auto-generated scripts such as PlayerInputManager. The new input system automatically detects button presses and assigns certain methods to them, which are called from other scripts to "do stuff". 
 For example, OnMove(), which we call in PlayerController, is a Value (Vector2) action in the Player action map with multiple composite bindings for different control schemes. We can give it context for what each composite part (read as a certain Vector2 value) does -In this case, accelerate in a particular direction- without needing to specify an exact key or button in PlayerController.
@@ -16,12 +20,19 @@ Health, speed, weight, and traction are stored as empty variables in BlankBot an
 Collisions with objects such as projectiles and other players' weapons use OnTriggerEnter() to apply consequences on a hit. All classes derived from Weapon have a baseDamage float, which determines how much should be subtracted from the player's health on collision with that weapon. Once the player's health reaches zero or less than zero, the bot prefab will destroy itself. 
 
 ## Attachments/Weapons
-Every attachment and projectile has its own class deriving from Weapon. This is the case even if the attachment is passive, as "Weapon" is just the internal name for anything that needs to inherit variables or methods from that class. We set up the system in this way so that each class of Weapon can have its own unique behaviour modified from its base class. Any future variants of the existing weapons will inherit from the same tree.
+Every attachment has its own class deriving from Weapon. This is the case even if the attachment is passive, as "Weapon" is just the internal name for anything that needs to inherit variables or methods from that class. We set up the system in this way so that each class of Weapon can have its own unique behaviour modified from its base class. Any future variants of the existing weapons will inherit from the same tree.
 
-### Gun and Bullet
+### Gun
 
+### Saw
+
+### Shield
+
+### Grapple
+
+## Projectiles
+
+### Bullets
 Bullets are instantiated in the Gun script and immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds.
-
-## Formatting
 
 
