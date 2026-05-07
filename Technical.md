@@ -1,5 +1,5 @@
 ## Formatting
-Scripts, functions and GameObjects in the hierarchy are named in PascalCase to match classes. Scenes and variables are named in camelCase. 
+Scripts, functions and GameObjects are named in PascalCase to match classes. Scenes and variables are named in camelCase. 
 Debug messages should clearly communicate what is happening. Any iterations of a file should be named fileName.00X, counting upwards to 999.
 
 ## Controls and Input
