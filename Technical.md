@@ -1,6 +1,6 @@
 ## Formatting
 Scripts, functions and GameObjects are named in PascalCase to match classes. Scenes and variables are named in camelCase. 
-Debug messages should clearly communicate what is happening. Any iterations of a file should be named fileName.001, counting upwards to 999.
+Debug messages should be specific and clearly communicate what is happening. Any iterations of a file should be named fileName.001, counting upwards to 999.
 
 ## Controls and Input
 Player input is handled by the new unity input system. Control schemes are created in the unity UI using an Input Action Asset as well as auto-generated scripts such as PlayerInputManager. The new input system automatically detects button presses and assigns certain methods to them, which are called from other scripts to "do stuff". 
@@ -23,8 +23,10 @@ Collisions with objects such as projectiles and other players' weapons use OnTri
 Every attachment has its own class deriving from Weapon. This is the case even if the attachment is passive, as "Weapon" is just the internal name for anything that needs to inherit variables or methods from that class. We set up the system in this way so that each class of Weapon can have its own unique behaviour modified from its base class. Any future variants of the existing weapons will inherit from the same tree. Weapons have an attached Client owner, which is assigned upon instantiation as the Client of the WeaponController that built it.
 
 ### Gun
+Gun uses a coroutine to manage its cooldown, which resets after every shot. Fire() can only be called if the cooldown is over and the gun still has remaining bullets.
 
 ### Saw
+Saw has an attached rigidbody and collider in order to detect other player hitboxes. It also uses coroutines, both as a cooldown and timer, allowing it to temporarily deal more damage than usual on Fire().
 
 ### Shield
 
@@ -34,5 +36,6 @@ Every attachment has its own class deriving from Weapon. This is the case even i
 Projectiles are objects that are instantiated by a Weapon. Like Weapons, they hold an owner variable of Client to keep track of which player they originate from.
 ### Bullet
 Bullets are instantiated in the Gun script and immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds. When they hit another GameObject, they will search that object for a PlayerController component and assess whether or not that PlayerController has the same Client at this bullet. If not, then the bullet will deal damage. This prevents players accidentally dying from shooting themselves.
+###
 
 
