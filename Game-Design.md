@@ -30,9 +30,9 @@ Manager -> Managing -> Switching
 **Weapon Design breakdown**
 Weapons breakdown into generally 2 types, passive and active, with active breaking down into multiple sections
 * Passive
-Passive means that there is no activation for the weapon, and its impact in game play heavily relies on how the user interacts with it, for example, a knife would be passive, there is no way to activate a knife, but if a player with a knife were to collide into a player without one, then it would do damage
+* Passive means that there is no activation for the weapon, and its impact in game play heavily relies on how the user interacts with it, for example, a knife would be passive, there is no way to activate a knife, but if a player with a knife were to collide into a player without one, then it would do damage
 * Active
-An active weapon requires an activation for it to be fully utilized, this does not mean that the weapon itself has no passive effect, but that the weapon can also activate it to affect the game in another way. Take for example a buzz saw, passively it may do damage, but when activated (spinning) it will do more.
+* An active weapon requires an activation for it to be fully utilized, this does not mean that the weapon itself has no passive effect, but that the weapon can also activate it to affect the game in another way. Take for example a buzz saw, passively it may do damage, but when activated (spinning) it will do more.
   * Spawn
     * Stationary
     * Moving
