@@ -33,7 +33,7 @@ Saw has an attached rigidbody and collider in order to detect other player hitbo
 ### Grapple
 
 ## Projectiles
-Projectiles are objects that are instantiated by a Weapon. Like Weapons, they hold an owner variable of Client to keep track of which player they originate from.
+Projectiles are objects that are launched by a Weapon. Like Weapons, they hold an owner variable of Client to keep track of which player they originate from.
 ### Bullet
 Bullets are instantiated in the Gun script and immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds. When they hit another GameObject, they will search that object for a PlayerController component and assess whether or not that PlayerController has the same Client at this bullet. If not, then the bullet will deal damage. This prevents players accidentally dying from shooting themselves.
 ###
