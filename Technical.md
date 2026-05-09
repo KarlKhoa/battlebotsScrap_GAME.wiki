@@ -29,6 +29,7 @@ Gun uses a coroutine to manage its cooldown, which resets after every shot. Fire
 Saw has an attached rigidbody and collider in order to detect other player hitboxes. It also uses coroutines, both as a cooldown and timer, allowing it to temporarily deal more damage than usual on Fire().
 
 ### Shield
+Shield does not detect any colliders itself. Instead, Fire() turns on a bool in its parent WeaponController, which in turn disables PlayerController.Hurt() while it is true.
 
 ### Grapple
 
