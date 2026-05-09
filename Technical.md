@@ -36,7 +36,7 @@ Saw has an attached rigidbody and collider in order to detect other player hitbo
 Projectiles are objects that are launched by a Weapon. Like Weapons, they hold an owner variable of Client to keep track of which player they originate from.
 ### Bullet
 Bullets are instantiated in the Gun script and immediately destroy themselves upon impact with other GameObjects or after 0.2 seconds. When they hit another GameObject, they will search that object for a PlayerController component and assess whether or not that PlayerController has the same Client at this bullet. If not, then the bullet will deal damage. This prevents players accidentally dying from shooting themselves.
-###
+###Hook
 
 ## Weapon Selection
 Weapon selection is handled rather simply, there is a UI that remains inactive in addition to a function left on the script for the Game Manager activate when rounds end, then the weapon registry that's on the game manager is used, to create a random list of weapons equal to the player count +1. Those choices are "associated" with each button, displayed, in addition each the weapon selection script takes the sprite that each weapon, inheriting from the weapon class has, and puts it onto the button so the player knows what they are selecting, after selecting the buttons are updated to show which choices are no longer available. There is a public sprite variable on the script for what is displayed when there is now weapon associate with a button. After that the player chooses a slot for their weapon to be bound to, which replaces the weapon currently in that slot. To handle the multiple players who have control over the selection UI we're using the multiplayer event system.
