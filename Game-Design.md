@@ -5,7 +5,9 @@ Party game, local co-op tank fighter.
 * This is a party game. it should be easy to pick up and hectic to play. (Keep systems simple)
 * The core of the game is to build a robot, and fight with it. Everything else is secondary. 
 * All attachments should feel impactful
-Target Audience
+
+## Target Audience
+Casual, couch gaming types are the primary demographic, but the weapons system should ideally be sophisticated enough to attract solo players.
 
 ## **Game Flow**
 
