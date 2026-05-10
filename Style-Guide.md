@@ -5,7 +5,7 @@ Low Poly 3D
 * The game's shader should create the illusion of a thick outline on each model.
 
 ### Colour Scheme
-Colours should be bright and appealing. Bold, primary colours reminiscent of Sonic CD,
+Colours should be bright and appealing. Bold, primary colours reminiscent of Sonic CD, (more named examples)
 
 (Example Images)
 
