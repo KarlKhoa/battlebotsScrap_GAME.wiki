@@ -38,8 +38,7 @@
   </div>
 </div>
 
-## UI and Map Mockups
-
+### UI and Map Mockups
 <div class="row">
   <div class="column">
     <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/UI%20Mock%20up%20001.jpg" />
