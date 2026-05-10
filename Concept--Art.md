@@ -82,3 +82,30 @@ The game uses a bold primary colour built around yellow, red, blue, and green to
 * **Green** leans on a leaf line pattern and military panels.
 
 Neutral colours such as black, white, and grey are used sparingly to support the main palette rather than overpower it. This keeps the visuals bright, readable, and consistent with the game's chaotic party-game identity.
+
+### Weapon Categories
+
+The weapons in the game use objects found in a household, such as toys, tools, and improvised materials. Each weapon category is designed to feel playful and chaotic while remaining visually readable during gameplay.
+
+**Impact Weapons** - weapons focused on direct close-range damage using blunt force or spinning attachments.
+* Knife
+* Rolling pins
+* Hammers
+* Saw
+
+**Projectile Weapons** - weapons that launch lightweight objects or improvised projectiles across the arena.
+* Ping pong ball launchers
+* Nerf-style guns/arrows
+* Gun
+
+**Utility Weapons** - Tools to manipulate movement or positioning.
+* Magnets
+* Grappling gun
+* Hook
+* Glue sprayer
+
+**Defensive Equipment** - attachments focused on protection and survivability.
+* Pot lid shields
+* Foam bumpers
+* Pillow armour
+* Tires
