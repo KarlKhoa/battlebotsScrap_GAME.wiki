@@ -7,13 +7,10 @@ Low Poly 3D
 ### Colour Scheme
 Colours should be bright and appealing. Bold, primary colours reminiscent of Sonic Mania, and Arms.
 
-## <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/26f5f63c-d882-485c-bd84-cc50770e3dd6" />
-
-## <img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/7a07aac5-884f-4b0b-b6e7-a1294919bae6" />
+<img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/26f5f63c-d882-485c-bd84-cc50770e3dd6" />
+<img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/7a07aac5-884f-4b0b-b6e7-a1294919bae6" />
 
 
 
 ### Visual Language and Character
 Scrappy, ramshackle designs. The bots are constructed by inexperienced children with sticky tape and a dream, so they should look the part. Bots should have a clear "front" and "back", distinguished by simple accessories (ie. googly eyes, sunglasses, a hat), as well as an identifiable logo that clearly shows which end is which.
-
-(Example images)
