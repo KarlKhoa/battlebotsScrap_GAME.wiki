@@ -6,7 +6,7 @@
   </div>
 
   <div class="column">
-    <img width="1920" height="1080" alt="Concept_Art" src="https://github.com/user-attachments/assets/24119164-63cf-4a81-b23f-8c166d34dd3b" />
+    <img width="426" height="240" alt="Concept_Art" src="https://github.com/user-attachments/assets/24119164-63cf-4a81-b23f-8c166d34dd3b" />
   </div>
 
   <div class="column">
