@@ -30,6 +30,10 @@
 <div class="row">
   <div class="column">
     <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Weapons.jpg" />
+    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Weapon%20model%20001.jpg" />
+  </div>
+  <div class="column">
+    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Weapon%20model%20002.jpg" />
     <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/weapons%20002.jpg" />
   </div>
 </div>
