@@ -1,9 +1,12 @@
 ### Bot Iterations
 <div class="row">
   <div class="column">
-    <img width="300" height="300" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Nathan_botconcept001.png" />
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Red%20iteration.jpg" />
+    <img width="426" height="240" alt="Concept_001" src="https://github.com/user-attachments/assets/dd2dae0c-8f2d-443c-b6f4-a5d7787d1d07" />
+    <img width="426" height="240" alt="Concept_002" src="https://github.com/user-attachments/assets/380d656a-cf24-4526-af2a-ed9692e1cf86" />
+    <img width="426" height="240" alt="Nathan_botconcept001" src="https://github.com/user-attachments/assets/d031763e-9ff4-492b-b9ae-7677ed598a32" />
   </div>
+
+
 
   <div class="column">
     <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Yellow%20iteration.jpg" />
