@@ -5,9 +5,12 @@ Low Poly 3D
 * The game's shader should create the illusion of a thick outline on each model.
 
 ### Colour Scheme
-Colours should be bright and appealing. Bold, primary colours reminiscent of Sonic CD, (more named examples)
+Colours should be bright and appealing. Bold, primary colours reminiscent of Sonic Mania, and Arms.
 
 ## <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/26f5f63c-d882-485c-bd84-cc50770e3dd6" />
+
+## <img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/7a07aac5-884f-4b0b-b6e7-a1294919bae6" />
+
 
 
 ### Visual Language and Character
