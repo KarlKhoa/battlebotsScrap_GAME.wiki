@@ -7,7 +7,7 @@ Low Poly 3D
 ### Colour Scheme
 Colours should be bright and appealing. Bold, primary colours reminiscent of Sonic Mania, and Arms.
 
-<img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/26f5f63c-d882-485c-bd84-cc50770e3dd6" />
+<img width="426" height="240" alt="image" src="https://github.com/user-attachments/assets/26f5f63c-d882-485c-bd84-cc50770e3dd6" />
 <img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/7a07aac5-884f-4b0b-b6e7-a1294919bae6" />
 
 
