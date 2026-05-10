@@ -21,11 +21,6 @@ Arenas will be mostly open with scattered hazards and varying terrain. The layou
 (CURRENTLY NOT INTEGRATED)
 
 
-## **Robot Behaviour**
-
-Manager -> Managing -> Switching
-
-
 ## **Weapon Design**
 Weapons breakdown into generally 2 types, passive and active, with active breaking down into multiple sections
 * Passive - Passive means that there is no activation for the weapon, and its impact in game play heavily relies on how the user interacts with it, for example, a knife would be passive, there is no way to activate a knife, but if a player with a knife were to collide into a player without one, then it would do damage
