@@ -5,19 +5,6 @@
     <img width="426" height="240" alt="Concept_002" src="https://github.com/user-attachments/assets/380d656a-cf24-4526-af2a-ed9692e1cf86" />
   </div>
 
-
-
-  <div class="column">
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Yellow%20iteration.jpg" />
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Yellow%20iteration%2001.jpg" />
-  <div class="column">
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Blue%20iteration.jpg" />
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Green%20iteration.jpg" />
-  </div>
-  <div class="column">
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Concept%20001.jpg" />
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Concept%20002.jpg" />
-  </div>
   <div class="column">
     <img width="426" height="240" alt="image" src="https://github.com/user-attachments/assets/db0fe4f8-e4f2-4d80-8fc8-9c552d6c1092" />
     <img width="426" height="240" alt="image" src="https://github.com/user-attachments/assets/6359ea87-cc58-44ce-b1e8-7fecea09b3eb" />
