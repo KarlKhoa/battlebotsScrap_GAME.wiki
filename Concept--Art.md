@@ -44,13 +44,16 @@
 </div>
 
 ### UI and Map Mockups
+
 <div class="row">
   <div class="column">
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/UI%20Mock%20up%20001.jpg" />
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/UI%20Mock%20up%20002.jpg" />
+    <img width="426" height="240" alt="UI_Mock_up_001" src="https://github.com/user-attachments/assets/8b98af3b-1c88-404a-827f-37f00d4677d9" />
+    <img width="426" height="240" alt="UI_Mock_up_002" src="https://github.com/user-attachments/assets/bde733b4-1607-4d5d-a95a-00fab8ec8c0b" />
   </div>
+
   <div class="column">
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/UI%20Mock%20up%20003.jpg" />
-    <img width="426" height="240" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Map%20concept.jpg" />
+    <img width="426" height="240" alt="Customize_screen" src="https://github.com/user-attachments/assets/760206c4-cc4b-47ed-a5cd-25c11716631e" />
+    <img width="426" height="240" alt="Arena_map" src="https://github.com/user-attachments/assets/718a82db-8dc3-42f9-8b1c-d02c40537329" />
   </div>
+
 </div>
