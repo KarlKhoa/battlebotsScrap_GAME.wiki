@@ -71,3 +71,12 @@ The designs prioritise:
 * Bold graphic contrast
 * Simplified mechanical forms
 * Toy-like charm
+
+### Colour
+
+The game uses a bold primary colour built around yellow, red, blue, and green to reinforce gameplay readability, player identity, and the scrappy/toy-inspired visual style. 
+
+**Yellow** bee-like shape, featuring black and yellow warning stripes.
+**Red** spotted patterns like a ladybug, playful energy with rounded forms.
+**Blue** focuses on sound-like objects and symmetrical layouts.
+**Green** leans on a leaf line pattern and military panels.
