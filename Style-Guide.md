@@ -18,3 +18,5 @@ Colours should be bright and appealing. Bold, primary colours reminiscent of Son
 
 ### Visual Language and Character
 Scrappy, ramshackle designs. The bots are constructed by inexperienced children with sticky tape and a dream, so they should look the part. Bots should have a clear "front" and "back", distinguished by simple accessories (ie. googly eyes, sunglasses, a hat), as well as an identifiable logo that clearly shows which end is which.
+
+<img width="672" height="542" alt="image" src="https://preview.redd.it/pick-your-doomba-v0-n0wdswh58yz11.png?auto=webp&s=166976e4ba418e8fc228ca14c4a21ad78d0287a2" />
