@@ -151,11 +151,13 @@ Every map should contain:
 
 * Stacked junk piles
 * Rusted metal
-* Old tires
+* Old tyres
 * Broken machineries
 * Magnetic clamp
 * Crushing machinery
 
+### Moodboard Direction
 
+The visual moodboard of the game is inspired by the five human senses: touch, smell, sight, taste, and hearing. These sensory themes help shape the game's atmosphere, colours, and player interaction.
 
 
