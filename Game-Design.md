@@ -19,8 +19,7 @@ During the initial pick phase the order is random.
 
 
 ### **Arena** 
-Arenas will be mostly open with scattered hazards and varying terrain. The layout will change every round. 
-(CURRENTLY NOT INTEGRATED)
+Arenas will be mostly open with scattered hazards and varying terrain. The layout will change every round.
 
 
 ## **Weapon Design**
