@@ -1,4 +1,3 @@
-
 ### Bot Iterations
 <div class="row">
   <div class="column">
