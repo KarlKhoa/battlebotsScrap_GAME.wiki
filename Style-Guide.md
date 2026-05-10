@@ -5,9 +5,11 @@ Low Poly 3D
 * The game's shader should create the illusion of a thick outline on each model.
 
 ### Colour Scheme
-Colours should be bright and appealing. Bold, primary colours reminiscent of... (examples)
+Colours should be bright and appealing. Bold, primary colours reminiscent of Sonic CD,
+
 (Example Images)
 
 ### Visual Language and Character
 Scrappy, ramshackle designs. The bots are constructed by inexperienced children with sticky tape and a dream, so they should look the part. Bots should have a clear "front" and "back", distinguished by simple accessories (ie. googly eyes, sunglasses, a hat), as well as an identifiable logo that clearly shows which end is which.
+
 (Example images)
