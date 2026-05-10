@@ -31,8 +31,6 @@ Saw has an attached rigidbody and collider in order to detect other player hitbo
 ### Shield
 Shield does not detect any colliders itself. Instead, Fire() turns on a bool in its parent WeaponController, which in turn disables PlayerController.Hurt() while it is true.
 
-### Grapple
-
 ## Projectiles
 Projectiles are objects that are launched by a Weapon. Like Weapons, they hold an owner variable of Client to keep track of which player they originate from.
 ### Bullet
