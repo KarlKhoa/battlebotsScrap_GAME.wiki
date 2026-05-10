@@ -7,11 +7,14 @@ Party game, local co-op tank fighter.
 * All attachments should feel impactful
 
 ## Target Audience
-Casual, couch gaming types are the primary demographic, but the weapons system should ideally be sophisticated enough to attract solo players.
+Casual, couch gaming types are the primary demographic, but the weapons system should ideally be sophisticated enough to attract players who would want to explore its intricacies on a deeper level.
+
+## First 5 Minutes
+When the players first start the game, they will first encounter a bold, brightly coloured but simple menu in which they can choose to adjust the settings, play, or quit. The Settings tab in the menu should showcase the game's controls, as well as allow Player 1 to change various in-game and UI elements, such as screen brightness, volume, text and image size, number of rounds per game, the inclusion or exclusion of certain weapons from the pool, amount of hazards in each arena, which arenas to include or exclude from the game, etc. Changing the settings should not take more than a few minutes, and is entirely optional, as players can simply hit play and immediately begin. Upon entering the actual game, the player will enter a lobby space, with a large central platform. In this lobby, up to 4 players can join the game. Players do not have weapons yet in the lobby. Once two or more players move onto the central platform, a countdown will begin, urging any additional players to move onto the area or be excluded from the game. No further players can join after the countdown ends. Every round begins with a construction segment, in which players get to choose a weapon from a randomised pool and attach it to their bot. This is done in order of the player with the least to most points. Once a player chooses a weapon from the set, that weapon disappears, leaving the other players to scrounge over what is left. After picking a weapon, players then select which side of the bot upon which to attach it. Each side of the bot corresponds to a specific button, and the orientation of each weapon can drastically change how that weapon is used. For example, attaching a saw to the front of the bot might make it an effective tool for ramming into opponents, but on the side, it would work more defensively as a deterrent to incoming melee attacks. Gameplay should feel clunky, yet satisfying, with a not-insignificant amount of the fun coming from the kinds of wacky shenanigans that naturally arise through the physics engine. The round ends when all but one player is left standing, and should be over fast. The entire game may even be over within those first 5 minutes. The appeal of the game, and what should keep people playing, is the drive to "get back" at other players for perceived unfair play, and to try out other weapons they didn't get to use the first time.
 
 ## **Game Flow**
 
-Round based: Initial Selection phase - Combat phase - Repeat until victory
+Round based: Initial Selection phase -> Combat phase -> Repeat until victory
 
 ### **Selection phase**
 Players take turns selecting weapons to attach to their robots from the same pool of (players+1) attachments. Players pick in reverse point order with the leading players picking last.
