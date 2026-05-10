@@ -1,5 +1,5 @@
 ## **Genres**
-Party game
+Party game, local co-op tank fighter.
 
 ## **Core Principles**
 * This is a party game. it should be easy to pick up and hectic to play. (Keep systems simple)
