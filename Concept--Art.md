@@ -1,5 +1,5 @@
 
-### Bots
+### Bot Iterations
 <div class="row">
   <div class="column">
     <img width="300" height="300" alt="image" src="https://github.com/AbolethsBelch/CRE311-Art-Repo/blob/main/Concept%20Art/Images/Nathan_botconcept001.png" />
@@ -38,7 +38,7 @@
   </div>
 </div>
 
-## UI Mockups
+## UI and Map Mockups
 
 <div class="row">
   <div class="column">
