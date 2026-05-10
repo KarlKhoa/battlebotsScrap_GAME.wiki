@@ -61,4 +61,13 @@
 ### Moodboard
 <img width="834" height="882" alt="moodboard" src="https://github.com/user-attachments/assets/5346be55-b7d2-43e1-822b-a6d129f66e9b" />
 
+### Art Direction
 
+The playable Roombas are designed as highly stylised cleaning robots with exaggerated visual identities. Each Roomba uses distinct graphic motifs, panel layouts, and symbolic markings to communicate personality.
+
+The designs prioritise:
+* Immediate player recognition
+* Strong top-down readability
+* Bold graphic contrast
+* Simplified mechanical forms
+* Toy-like charm
