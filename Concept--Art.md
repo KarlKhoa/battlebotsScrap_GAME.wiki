@@ -76,7 +76,9 @@ The designs prioritise:
 
 The game uses a bold primary colour built around yellow, red, blue, and green to reinforce gameplay readability, player identity, and the scrappy/toy-inspired visual style. 
 
-**Yellow** bee-like shape, featuring black and yellow warning stripes.
-**Red** spotted patterns like a ladybug, playful energy with rounded forms.
-**Blue** focuses on sound-like objects and symmetrical layouts.
-**Green** leans on a leaf line pattern and military panels.
+* **Yellow** bee-like shape, featuring black and yellow warning stripes.
+* **Red** spotted patterns like a ladybug, playful energy with rounded forms.
+* **Blue** focuses on sound-like objects and symmetrical layouts.
+* **Green** leans on a leaf line pattern and military panels.
+
+Neutral colours such as black, white, and grey are used sparingly to support the main palette rather than overpower it. This keeps the visuals bright, readable, and consistent with the game's chaotic party-game identity.
