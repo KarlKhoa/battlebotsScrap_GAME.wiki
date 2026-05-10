@@ -121,7 +121,7 @@ Every map should contain:
 * Interactive props
 * Strong colour identity
 
-**Desert Arena** 
+**Desert Arena** - a dusty arena battleground filled with sand, cracked terrain and rock formations.
 
 * Yellow-orange sand
 * Cracked terrain/rock
@@ -129,7 +129,7 @@ Every map should contain:
 * Sandstorm
 * Sand pits
 
-**Ice Arena**
+**Ice Arena** - a slippery frozen environment.
 
 * Glossy ice surfaces
 * Blue-white lighting
@@ -137,3 +137,25 @@ Every map should contain:
 * Frozen spikes
 * Blizzard
 * Slippery movement
+
+**Lava Arena** - an intense and dangerous arena that puts pressure on the players.
+
+* Glowing orange-red light
+* Smoke and sparks
+* Black volcanic surfaces
+* Lava pools 
+* Molten rocks
+* Rising lava
+
+**Junkyard Arena** - A cluttered battlefield built from discarded appliances, broken objects, and piles of scrap materials.
+
+* Stacked junk piles
+* Rusted metal
+* Old tires
+* Broken machineries
+* Magnetic clamp
+* Crushing machinery
+
+
+
+
