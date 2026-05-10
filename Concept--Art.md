@@ -109,3 +109,31 @@ The weapons in the game use objects found in a household, such as toys, tools, a
 * Foam bumpers
 * Pillow armour
 * Tires
+
+### Arena Direction
+
+The arenas are designed to make the game feel like a more chaotic environment. Each arena should feel playful, interactive, and visually distinct.
+
+Every map should contain:
+* Readable landmarks
+* Environmental hazards
+* Traversal opportunities
+* Interactive props
+* Strong colour identity
+
+**Desert Arena** 
+
+* Yellow-orange sand
+* Cracked terrain/rock
+* Dusty
+* Sandstorm
+* Sand pits
+
+**Ice Arena**
+
+* Glossy ice surfaces
+* Blue-white lighting
+* Snow buildup
+* Frozen spikes
+* Blizzard
+* Slippery movement
