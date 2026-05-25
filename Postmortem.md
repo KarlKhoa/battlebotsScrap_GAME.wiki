@@ -1,6 +1,6 @@
 ## What Went Well?
 The 'party game' feel was successfully achieved. We were also proactive in asking for help when needed. There was also very little conflict regarding the content of the game, we managed to collaborate well with our ideas. The place we ended up with the aesthetic development is something we all found enjoyable and unique; the "roomba fight" angle, while it wasn't the original intent, is charming and fun.
-## What Didn't Go Well
+## What Didn't Go Well?
 Game is not entirely functional (visually). More focus should have been given to the gameplay loop and UI. Communication could have been better; Stand-ups should have been more frequent, although there was some communication it probably wasn't enough. Much of the work was left until the last minute. Some work on the code became a time sink as it didn't end up being useful; too much pre-optimisation.
-## What would we have done differently?
+## What Would We Have Done Differently?
 We should have utilised the Discord more for giving feedback on design iterations. We also should have been updating the wiki throughout the project instead of waiting until crunch time to flesh it out properly.
