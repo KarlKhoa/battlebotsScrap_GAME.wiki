@@ -41,4 +41,5 @@ Weapon selection is handled rather simply, there is a UI that remains inactive i
 
 ## Blender upload settings
 Rotate models 90 degrees on x axis, apply transform and rotate -90 degrees back.
+
 <img width="238" height="975" alt="image" src="https://github.com/user-attachments/assets/6ec0014e-d9c7-4743-9e9f-06f586d2ea12" />
