@@ -221,11 +221,29 @@ To unify the game's art direction, we revised our environment style guide and re
 
 <img width="426" height="240" alt="VacuuScrap Logo Vector" src="https://github.com/user-attachments/assets/56dbf397-083f-4f8c-82f0-016c2b77b65b" />
 
+**Design Direction & Typography:**
+
+**Metallic "VACUU-" Header:** Uses a heavy, bolted industrial typeface in metallic grey to represent the mechanical Roomba chassis.
+
+**Cutout "SCRAP!" Lettering:** Styled like mismatched paper strips and scrap cutouts in our four core player colours (**Red, Blue, Green, Yellow**) plus/black white accents. This immediately communicates the chaotic, improvised party-game energy.
+
+**Oversized Exclamation Mark:** Angled dynamically on the right to give the logo an energetic, comic-book punch that reads clearly on posters, banners, and the main menu. 
 
 ###Key Art Poster Iteration
 
-To promote **VacuuScrap!** for playtesting and showcase displays, we designed a vertical key art poster capturing a 4-player living room brawl mid-action.
+To promote **VacuuScrap!** for playtesting and showcase displays, we designed a vertical key art poster that captures a 4-player living room brawl in mid-action.
 
+<div class="row">
+  <div class="column">
+   <img width="426" height="240" alt="Poster WIP" src="https://github.com/user-attachments/assets/235f79e7-05a2-4b59-bde2-b29a3e0a40b7" />
+n">
+   <img width="426" height="240" alt="poster" src="https://github.com/user-attachments/assets/a813bbf6-b39c-41b3-9355-20e4093ffe5a" />
+  </div>
+
+  <div class="column">
+   <img width="426" height="240" alt="Game Poster" src="https://github.com/user-attachments/assets/dcc0a009-bff5-4b18-a30c-4bc0016523ec" />
+   <img width="426" height="240" alt="Game Poster1" src="https://github.com/user-attachments/assets/73802ccd-cdd3-4dc6-8b42-deea4b318136" />
+  </div>
 
 
 
