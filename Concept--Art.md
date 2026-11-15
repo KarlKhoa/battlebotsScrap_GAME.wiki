@@ -162,11 +162,11 @@ During early production, we explored creating four separate themed battlegrounds
 
 **Why We Made This Change:**
 
-***Stronger Thematic Cohesion:** Roombas are household cleaning robots armed with everyday household furniture and items. Setting the battle inside a living room ties the characters, weapons, and environment into one unified world.
+**Stronger Thematic Cohesion:** Roombas are household cleaning robots armed with everyday household furniture and items. Setting the battle inside a living room ties the characters, weapons, and environment into one unified world.
 
-***Focused Scope & Polish:** Instead of splitting production time across four separate environment kits, concentrating on one living room allows us to build richer interactive props, better environment storytelling, and higher-polish visuals. 
+**Focused Scope & Polish:** Instead of splitting production time across four separate environment kits, concentrating on one living room allows us to build richer interactive props, better environment storytelling, and higher-polish visuals. 
 
-***Toy-Scale Gameplay Feel:** An oversized living room emphasises the playful contrast of miniature cleaning bots battling around giant sofas, tables, and household hazards.
+**Toy-Scale Gameplay Feel:** An oversized living room emphasises the playful contrast of miniature cleaning bots battling around giant sofas, tables, and household hazards.
 
 ## Environment Asset Iteration: Realistic vs. Stylised Furniture
 
@@ -175,11 +175,11 @@ Our first batch of living room furniture was modelled with realistic wood-grain 
 
 To unify the game's art direction, we revised our environment style guide and rebuilt the furniture set in **Blender** using stylised, cartoonish shapes and clean gradient shading that complement the toy-like bots.
 
-***Exaggerated Proportions:** Use thick splayed legs, oversized handles, and slightly tapered silhouettes to give furniture personality and cartoon charm.
+**Exaggerated Proportions:** Use thick splayed legs, oversized handles, and slightly tapered silhouettes to give furniture personality and cartoon charm.
 
-***Clean Surfaces Over Photorealistic Noise:** Use smooth base colours, subtle gradients, or stylised shaders instead of high-frequency wood grain or fabric bump maps.
+**Clean Surfaces Over Photorealistic Noise:** Use smooth base colours, subtle gradients, or stylised shaders instead of high-frequency wood grain or fabric bump maps.
 
-***Gameplay Readability & Contrast:** Keep floor surfaces in warm, neutral tones so the bright primary colours of the Roombas (**Yellow, Red, Green, Blue**) stand out clearly during chaotic 4-player combat. 
+**Gameplay Readability & Contrast:** Keep floor surfaces in warm, neutral tones so the bright primary colours of the Roombas (**Yellow, Red, Green, Blue**) stand out clearly during chaotic 4-player combat. 
 
 <div class="row">
   <div class="column">
@@ -195,6 +195,16 @@ To unify the game's art direction, we revised our environment style guide and re
   <div class="column">
    <img width="426" height="240" alt="small_cabinet_texture" src="https://github.com/user-attachments/assets/fc5ba373-a57d-4ee2-9292-a5cfb0bb83a9" />
    <img width="426" height="240" alt="small_table_texture" src="https://github.com/user-attachments/assets/2999299c-a2da-4e7e-8543-b63ee7eb0417" />
+  </div>
+
+  <div class="column">
+   <img width="426" height="240" alt="LargestSofa" src="https://github.com/user-attachments/assets/ba5a9917-0b57-4318-bbf4-341acfd9aadc" />
+   <img width="426" height="240" alt="MediumSofa" src="https://github.com/user-attachments/assets/fd2d3b56-a5de-4c20-98c3-3a7fa4c22a22" />
+  </div>
+
+  <div class="column">
+   <img width="426" height="420" alt="ThreeSeater" src="https://github.com/user-attachments/assets/c107a923-85e6-4cb6-9f51-b00108bbbfe7" />
+   <img width="426" height="420" alt="Screenshot 2026-10-16 093810" src="https://github.com/user-attachments/assets/8d353e1a-cbf5-488b-99ea-d711a323fe1b" />
   </div>
 
 ### Moodboard Direction
