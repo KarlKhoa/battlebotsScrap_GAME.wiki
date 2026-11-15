@@ -25,4 +25,8 @@ Scrappy, ramshackle designs. The bots are constructed by inexperienced children 
 
 Following our pivot from realistic furniture prototypes to a cohesive cartoon living room,, all environment props must match the stylised aesthetics of the bots:
 
-*Chunky Bevels Over the Edges:** Bevel all sofa cushions, tables, and cabinet corners so edges catch soft highlights and match our low-poly stylised aesthetic.
+**Chunky Bevels Over the Edges:** Bevel all sofa cushions, tables, and cabinet corners so edges catch soft highlights and match our low-poly stylised aesthetic.
+
+**Exaggerated Proportions:** Use angled splayed legs, oversized cabinet pulls, and tapered silhouettes rather than realistic architectural measurements.
+
+**No Photorealistic Noise:** Avoid high-frequency wood-grain, woven fabric bump maps, or gritty surface noise. Use smooth base colours and stylised shading so furniture blends seamlessly with the Roombas.
