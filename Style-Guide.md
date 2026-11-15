@@ -21,7 +21,14 @@ Scrappy, ramshackle designs. The bots are constructed by inexperienced children 
 
 <img width="403" height="325" alt="image" src="https://preview.redd.it/pick-your-doomba-v0-n0wdswh58yz11.png?auto=webp&s=166976e4ba418e8fc228ca14c4a21ad78d0287a2" />
 
-## 3D Environment & Furniture Guidelines (Living Room Pivot)
+### Design Philosophy
+
+**VacuuScrap!** is built on a simple, playful premise: **what happens when everyday household cleaning robots are strapped with DIY toys and set loose in a giant living room?** 
+
+Our goal is to deliver fast, accessible, couch-party chaos where laughter, physics-driven collisions, and split-second improvisation matter more than complex button combos.
+
+
+### 3D Environment & Furniture Guidelines (Living Room Pivot)
 
 Following our pivot from realistic furniture prototypes to a cohesive cartoon living room,, all environment props must match the stylised aesthetics of the bots:
 
