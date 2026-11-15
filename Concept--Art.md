@@ -109,6 +109,7 @@ The weapons in the game use objects found in a household, such as toys, tools, a
 * Ping pong ball launchers
 * Nerf-style guns/arrows
 * Gun
+* Water balloon
 
 **Utility Weapons** - Tools to manipulate movement or positioning.
 * Magnets
