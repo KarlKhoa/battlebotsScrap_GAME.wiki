@@ -56,6 +56,15 @@
     <img width="426" height="240" alt="Arena_map" src="https://github.com/user-attachments/assets/718a82db-8dc3-42f9-8b1c-d02c40537329" />
   </div>
 
+  <div class="column">
+    <img width="426" height="240" alt="Weapon attachment background simplified" src="https://github.com/user-attachments/assets/116e28fc-8cfb-4758-a793-b5c004dce4c7" />
+    <img width="426" height="240" alt="Weapon attachment background" src="https://github.com/user-attachments/assets/e15d3cfa-2a4f-445c-8fe5-52ff94fa7cc1" />
+   </div>
+
+   <div class="column">
+    <img width="426" height="240" alt="Weapon selection background" src="https://github.com/user-attachments/assets/c0f2371c-8fdf-46af-a718-45da2f0f6791" />
+   </div>
+
 </div>
 
 ### Moodboard
