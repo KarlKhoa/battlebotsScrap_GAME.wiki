@@ -239,6 +239,12 @@ Following our updated **stylised toy and household style guide**, each weapon wa
    <img width="426" height="240" alt="Screenshot 2026-11-13 150536" src="https://github.com/user-attachments/assets/98584433-caf1-4483-9fee-9095360c3066" />
   </div> 
 
+### Art Direction Notes for Weapon Models
+
+**Top-Down Readability:** Every attachment uses bold colour blocking (such as orange barrel tops and bright yellow bands) so players can tell which weapons an opponent has equipped in the middle of a fast-paced match.
+
+**Toy & Household Theme:** Switching from realistic firearms to foam dart blasters, water balloons, and cartoon sticky hands keeps the combat lighthearted, family-friendly, and consistent with the living room setting.
+
 ## Game Logo & Key Art Poster
 
 ### Game Logo Design
