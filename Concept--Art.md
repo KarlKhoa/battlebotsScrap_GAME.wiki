@@ -156,6 +156,39 @@ Every map should contain:
 * Magnetic clamp
 * Crushing machinery
 
+### Pivot from Multi-Biome Arenas to a Living Room Setting
+
+During early production, we explored creating four separate themed battlegrounds: **Desert, Ice, Lava, and Junkyard** arenas. As development progressed, we pivoted away from multiple disconnected environments to focus on a single, cohesive **Living Room Arena**.
+
+**Why We Made This Change:**
+
+***Stronger Thematic Cohesion:** Roombas are household cleaning robots armed with everyday household furniture and items. Setting the battle inside a living room ties the characters, weapons, and environment into one unified world.
+
+***Focused Scope & Polish:** Instead of splitting production time across four separate environment kits, concentrating on one living room allows us to build richer interactive props, better environment storytelling, and higher-polish visuals. 
+
+***Toy-Scale Gameplay Feel:** An oversized living room emphasises the playful contrast of miniature cleaning bots battling around giant sofas, tables, and household hazards.
+
+## Environment Asset Iteration: Realistic vs. Stylised Furniture
+
+### Why We Updated the Style Guide
+Our first batch of living room furniture was modelled with realistic wood-grain textures, woven fabric noise, and miniature metallic handles**. When placed next to our playable Roombas, the realistic textures and stiff architectural proportions created a noticeable visual clash. 
+
+To unify the game's art direction, we revised our environment style guide and rebuilt the furniture set in **Blender** using stylised, cartoonish shapes and clean gradient shading that complement the toy-like bots.
+
+***Exaggerated Proportions:** Use thick splayed legs, oversized handles, and slightly tapered silhouettes to give furniture personality and cartoon charm.
+
+***Clean Surfaces Over Photorealistic Noise:** Use smooth base colours, subtle gradients, or stylised shaders instead of high-frequency wood grain or fabric bump maps.
+
+***Gameplay Readability & Contrast:** Keep floor surfaces in warm, neutral tones so the bright primary colours of the Roombas (**Yellow, Red, Green, Blue**) stand out clearly during chaotic 4-player combat. 
+
+<div class="row">
+  <div class="column">
+   <img width="426" height="240" alt="large_sofa_texture" src="https://github.com/user-attachments/assets/4258258e-4204-4419-9a52-6e33bce87d48" />
+   <img width="565" height="480" alt="LargestSofa" src="https://github.com/user-attachments/assets/c41078bc-412d-415f-b8c7-c42f5c0f55f2" />
+  </div>
+
+
+
 ### Moodboard Direction
 
 The visual moodboard of the game is inspired by the five human senses: touch, smell, sight, taste, and hearing. These sensory themes help shape the game's atmosphere, colours, and player interaction.
