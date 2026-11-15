@@ -219,7 +219,7 @@ To unify the game's art direction, we revised our environment style guide and re
 
 ### Game Logo Design
 
-<img width="3000" height="1500" alt="VacuuScrap Logo Vector" src="https://github.com/user-attachments/assets/56dbf397-083f-4f8c-82f0-016c2b77b65b" />
+<img width="426" height="240" alt="VacuuScrap Logo Vector" src="https://github.com/user-attachments/assets/56dbf397-083f-4f8c-82f0-016c2b77b65b" />
 
 
 ###Key Art Poster Iteration
