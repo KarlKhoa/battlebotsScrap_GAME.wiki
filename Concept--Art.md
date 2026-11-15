@@ -234,7 +234,7 @@ To unify the game's art direction, we revised our environment style guide and re
 To promote **VacuuScrap!** for playtesting and showcase displays, we designed a vertical key art poster that captures a 4-player living room brawl in mid-action.
 
 <div class="row">
-  <div class="column">
+  <div class="colum
    <img width="426" height="240" alt="Poster WIP" src="https://github.com/user-attachments/assets/235f79e7-05a2-4b59-bde2-b29a3e0a40b7" />
 n">
    <img width="426" height="240" alt="poster" src="https://github.com/user-attachments/assets/a813bbf6-b39c-41b3-9355-20e4093ffe5a" />
