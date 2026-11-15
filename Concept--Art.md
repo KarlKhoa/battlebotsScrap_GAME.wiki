@@ -240,8 +240,8 @@ To promote **VacuuScrap!** for playtesting and showcase displays, we designed a 
   </div>
 
   <div class="column">
-   <img width="426" height="300" alt="Game Poster" src="https://github.com/user-attachments/assets/dcc0a009-bff5-4b18-a30c-4bc0016523ec" />
-   <img width="426" height="300" alt="Game Poster1" src="https://github.com/user-attachments/assets/73802ccd-cdd3-4dc6-8b42-deea4b318136" />
+   <img width="426" height="350" alt="Game Poster" src="https://github.com/user-attachments/assets/dcc0a009-bff5-4b18-a30c-4bc0016523ec" />
+   <img width="426" height="350" alt="Game Poster1" src="https://github.com/user-attachments/assets/73802ccd-cdd3-4dc6-8b42-deea4b318136" />
   </div>
 
 
