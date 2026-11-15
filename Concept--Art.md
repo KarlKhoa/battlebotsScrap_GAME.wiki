@@ -207,7 +207,12 @@ To unify the game's art direction, we revised our environment style guide and re
    <img width="426" height="420" alt="Screenshot 2026-10-16 093810" src="https://github.com/user-attachments/assets/8d353e1a-cbf5-488b-99ea-d711a323fe1b" />
   </div>
 
-### Moodboard Direction
+  <div class="column">
+   <img width="426" height="420" alt="Screenshot 2026-10-16 093820" src="https://github.com/user-attachments/assets/b84c17f1-b676-44c8-a3d3-f15a91a813a5" />
+  </div>
+</div>
+
+### Moodboard Direction </div>
 
 The visual moodboard of the game is inspired by the five human senses: touch, smell, sight, taste, and hearing. These sensory themes help shape the game's atmosphere, colours, and player interaction.
 
