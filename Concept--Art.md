@@ -184,7 +184,7 @@ To unify the game's art direction, we revised our environment style guide and re
 <div class="row">
   <div class="column">
    <img width="426" height="240" alt="large_sofa_texture" src="https://github.com/user-attachments/assets/4258258e-4204-4419-9a52-6e33bce87d48" />
-   <img width="565" height="480" alt="LargestSofa" src="https://github.com/user-attachments/assets/c41078bc-412d-415f-b8c7-c42f5c0f55f2" />
+   <img width="426" height="240" alt="medium_sofa_texture" src="https://github.com/user-attachments/assets/8565e147-69cf-4d4b-bb9b-c26bbf3ba89c" />
   </div>
 
 
