@@ -30,7 +30,7 @@ Our goal is to deliver fast, accessible, couch-party chaos where laughter, physi
 
 ### 3D Environment & Furniture Guidelines (Living Room Pivot)
 
-Following our pivot from realistic furniture prototypes to a cohesive cartoon living room,, all environment props must match the stylised aesthetics of the bots:
+Following our pivot from realistic furniture prototypes to a cohesive cartoon living room, all environment props must match the stylised aesthetics of the bots:
 
 **Chunky Bevels Over the Edges:** Bevel all sofa cushions, tables, and cabinet corners so edges catch soft highlights and match our low-poly stylised aesthetic.
 
