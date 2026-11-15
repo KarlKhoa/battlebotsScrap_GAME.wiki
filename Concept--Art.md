@@ -60,6 +60,9 @@
 
 ### Moodboard
 <img width="834" height="882" alt="moodboard" src="https://github.com/user-attachments/assets/5346be55-b7d2-43e1-822b-a6d129f66e9b" />
+### Moodboard Direction </div>
+
+The visual moodboard of the game is inspired by the five human senses: touch, smell, sight, taste, and hearing. These sensory themes help shape the game's atmosphere, colours, and player interaction.
 
 ### Art Direction
 
@@ -212,8 +215,17 @@ To unify the game's art direction, we revised our environment style guide and re
   </div>
 </div>
 
-### Moodboard Direction </div>
+## Game Logo & Key Art Poster
 
-The visual moodboard of the game is inspired by the five human senses: touch, smell, sight, taste, and hearing. These sensory themes help shape the game's atmosphere, colours, and player interaction.
+### Game Logo Design
+
+<img width="3000" height="1500" alt="VacuuScrap Logo Vector" src="https://github.com/user-attachments/assets/56dbf397-083f-4f8c-82f0-016c2b77b65b" />
+
+
+###Key Art Poster Iteration
+
+To promote **VacuuScrap!** for playtesting and showcase displays, we designed a vertical key art poster capturing a 4-player living room brawl mid-action.
+
+
 
 
