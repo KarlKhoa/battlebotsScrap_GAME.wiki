@@ -192,7 +192,10 @@ To unify the game's art direction, we revised our environment style guide and re
    <img width="426" height="240" alt="large_cabinet_texture" src="https://github.com/user-attachments/assets/cbe99a50-a646-4019-9c78-9128399c75b6" />
   </div>
 
-
+  <div class="column">
+   <img width="426" height="240" alt="small_cabinet_texture" src="https://github.com/user-attachments/assets/fc5ba373-a57d-4ee2-9292-a5cfb0bb83a9" />
+   <img width="426" height="240" alt="small_table_texture" src="https://github.com/user-attachments/assets/2999299c-a2da-4e7e-8543-b63ee7eb0417" />
+  </div>
 
 ### Moodboard Direction
 
