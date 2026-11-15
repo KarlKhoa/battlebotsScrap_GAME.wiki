@@ -215,6 +215,30 @@ To unify the game's art direction, we revised our environment style guide and re
   </div>
 </div>
 
+## 3D Weapons & Attachments (Production Models)
+
+Following our updated **stylised toy and household style guide**, each weapon was modelled in **Blender** with chunky silhouettes, bevelled edges, and vibrant primary/secondary colour accents so players can easily recognise attached gear from a top-down camera.
+
+<div class="row">
+  <div class="column">
+   <img width="426" height="240" alt="Screenshot 2026-06-06 175158" src="https://github.com/user-attachments/assets/f17d83cb-98aa-49b0-b140-4cb63d7d9218" />
+   <img width="426" height="240" alt="Screenshot 2026-06-06 181120" src="https://github.com/user-attachments/assets/6a9a075d-c9f1-4f99-b74a-4bf5215e0d9c" />
+  </div>
+
+  <div class="column">
+   <img width="426" height="240" alt="2026-11-11_19h12_50" src="https://github.com/user-attachments/assets/39779d49-c5bc-46bb-aaf9-84b2df61d62f" />
+   <img width="426" height="240" alt="2026-11-11_19h07_04" src="https://github.com/user-attachments/assets/e2980016-146e-433e-acec-085e13681734" />
+  </div>  
+
+  <div class="column">
+   <img width="426" height="240" alt="grapple" src="https://github.com/user-attachments/assets/2607d16f-ed00-413a-b27d-2418e1a338ed" />
+   <img width="426" height="240" alt="hook" src="https://github.com/user-attachments/assets/cb3f3729-19b5-4d08-bb4d-bf37f142cbef" />
+  </div> 
+
+  <div class="column">
+   <img width="426" height="240" alt="Screenshot 2026-11-13 150536" src="https://github.com/user-attachments/assets/98584433-caf1-4483-9fee-9095360c3066" />
+  </div> 
+
 ## Game Logo & Key Art Poster
 
 ### Game Logo Design
