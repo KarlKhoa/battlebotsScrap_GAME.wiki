@@ -1,0 +1,8 @@
+## What Went Well?
+We found how rock solid the base concept of the our game was, a common sentiment found across our play testing was how much people enjoyed the base concept of the game. In addition to that was how the showcasing our game went both at Lets Break Games and the Murdoch Showcase, there are a lot of advantages in presenting a couch party game at a public event and allowed us to have a lot of players play testing our game. Development wise our team had a good synergy, our ability to produce the last 2 weapons in terms of programming and assets showed that.
+
+## What Didn't Go Well
+There were some hiccups, on the day of our presentation we had to use a couple of our older builds because our current one didn't work and the build we were using was not ideal for he event so we had to open the game in unity to add quick fixes and rebuild it at the showcase. Outside of showcase problems, it shows that regardless of how much effort we put into the UI people still struggled to navigate through the game without explicit direction. In addition to that is that gameplay feedback was not explicit enough as players did not know when they did damage and how. Finally were control issues, that could have been improved to make moving the bots easier for newer players.
+
+## What Would We Have Done Differently
+The biggest problem of our development was the bottle neck of the programming, at some point we had precariously stacked so many scripts without optimizing and culling it made it hard to work on the code afterwards in fear of breaking anything else, we should have definitely been more astute on that, and been more proactive in fixing past code.
